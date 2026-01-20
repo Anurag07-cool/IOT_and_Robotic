@@ -1,32 +1,12 @@
-int red_led=3;
-int blue_led=5;
-int green_led=6;
+int led_pin=2;
 
 void setup(){
-  pinMode(3, OUTPUT);
-  pinMode(5, OUTPUT);
-  pinMode(6, OUTPUT);
+  pinMode(led_pin, OUTPUT);
 }
 
 void loop(){
-  analogWrite(3, 100);
-  analogWrite(6, 100);
-  analogWrite(5, 100);
-  delay(3000);
-  analogWrite(3, 50);
-  analogWrite(6, 150);
-  analogWrite(5, 150);
-  delay(3000);
-  analogWrite(3, 100);
-  analogWrite(6, 100);
-  analogWrite(5, 10);
-  delay(3000);
-  analogWrite(3, 95);
-  analogWrite(6, 10);
-  analogWrite(5, 150);
-  delay(3000);
-  analogWrite(3, 0);
-  analogWrite(6, 0);
-  analogWrite(5, 0);
+  digitalWrite(led_pin, HIGHT);
+  delay(1000);
+  digitalWrite(led_pin, LOW);
   delay(1000);
 }
